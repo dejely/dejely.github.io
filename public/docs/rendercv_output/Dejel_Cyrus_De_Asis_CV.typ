@@ -374,6 +374,23 @@ Hackathon champion and runner-up who works independently or in teams, documents 
 
 #regular-entry(
   [
+    #strong[Backend Engineering Intern - FlyRank]
+
+    - Made backend architecture decisions and selected technologies based on workload, performance, and maintainability.
+
+    - Designed database sharding strategies to distribute data and query load across shards.
+
+    - Planned autoscaling for backend services to adjust capacity as demand changed.
+
+  ],
+  [
+    6 months
+
+  ],
+)
+
+#regular-entry(
+  [
     #strong[Independent Software Developer]
 
     - Built internal-style web and mobile tools (dashboards, budgeting, reporting, monitoring) with React, TypeScript, Python, Expo, Supabase, PostgreSQL, and Firebase.

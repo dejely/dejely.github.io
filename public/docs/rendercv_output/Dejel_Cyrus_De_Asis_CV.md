@@ -191,6 +191,18 @@ Jan 2025
 
 
 # Experience
+## **Backend Engineering Intern - FlyRank**
+
+6 months
+
+- Made backend architecture decisions and selected technologies based on workload, performance, and maintainability.
+
+- Designed database sharding strategies to distribute data and query load across shards.
+
+- Planned autoscaling for backend services to adjust capacity as demand changed.
+
+
+
 ## **Independent Software Developer**
 
 Jan 2018 – present
