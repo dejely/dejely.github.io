@@ -103,6 +103,74 @@ Experienced with API integrations, LLM workflows on AWS, real-time data pipeline
 
 Hackathon champion and runner-up who works independently or in teams, documents systems clearly, and designs for process consistency and scalability.
 
+== Experience
+
+#regular-entry(
+  [
+    #strong[Backend Engineering Intern - FlyRank]
+
+    - Made backend architecture decisions and selected technologies based on workload, performance, and maintainability.
+
+    - Designed database sharding strategies to distribute data and query load across shards.
+
+    - Planned autoscaling for backend services to adjust capacity as demand changed.
+
+  ],
+  [
+    6 months
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Independent Software Developer]
+
+    - Built internal-style web and mobile tools (dashboards, budgeting, reporting, monitoring) with React, TypeScript, Python, Expo, Supabase, PostgreSQL, and Firebase.
+
+    - Integrated third-party APIs and cloud services, designed relational schemas, and automated repetitive workflows end to end.
+
+    - Wrote clear technical documentation and structured processes so projects could be handed off and extended.
+
+  ],
+  [
+    Jan 2018 – present
+
+    9 years
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[National AI Student Challenge 2025 - AWS Regional LLM League]
+
+    - Implemented and deployed LLM-supported workflows using AWS-based tools and cloud infrastructure.
+
+    - Built foundational knowledge in AI systems, prompt-based applications, and cloud-supported LLM workflows.
+
+  ],
+  [
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[CTF Player and Cybersecurity Learner]
+
+    - Competed in cybersecurity competitions covering network analysis, forensics, cryptography, and web exploitation.
+
+    - Conducted authorized security assessments of web systems, documenting risks and reporting through proper channels; this security-minded approach carries into safe API and data handling.
+
+  ],
+  [
+    Jan 2024 – present
+
+    3 years
+
+  ],
+)
+
 == Achievements
 
 #regular-entry(
@@ -367,73 +435,5 @@ Hackathon champion and runner-up who works independently or in teams, documents 
 
   ],
   [
-  ],
-)
-
-== Experience
-
-#regular-entry(
-  [
-    #strong[Backend Engineering Intern - FlyRank]
-
-    - Made backend architecture decisions and selected technologies based on workload, performance, and maintainability.
-
-    - Designed database sharding strategies to distribute data and query load across shards.
-
-    - Planned autoscaling for backend services to adjust capacity as demand changed.
-
-  ],
-  [
-    6 months
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[Independent Software Developer]
-
-    - Built internal-style web and mobile tools (dashboards, budgeting, reporting, monitoring) with React, TypeScript, Python, Expo, Supabase, PostgreSQL, and Firebase.
-
-    - Integrated third-party APIs and cloud services, designed relational schemas, and automated repetitive workflows end to end.
-
-    - Wrote clear technical documentation and structured processes so projects could be handed off and extended.
-
-  ],
-  [
-    Jan 2018 – present
-
-    9 years
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[National AI Student Challenge 2025 - AWS Regional LLM League]
-
-    - Implemented and deployed LLM-supported workflows using AWS-based tools and cloud infrastructure.
-
-    - Built foundational knowledge in AI systems, prompt-based applications, and cloud-supported LLM workflows.
-
-  ],
-  [
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[CTF Player and Cybersecurity Learner]
-
-    - Competed in cybersecurity competitions covering network analysis, forensics, cryptography, and web exploitation.
-
-    - Conducted authorized security assessments of web systems, documenting risks and reporting through proper channels; this security-minded approach carries into safe API and data handling.
-
-  ],
-  [
-    Jan 2024 – present
-
-    3 years
-
   ],
 )
