@@ -5,7 +5,7 @@
 #show: rendercv.with(
   name: "Dejel Cyrus De Asis",
   footer: context { [#emph[Dejel Cyrus De Asis -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Last updated in Oct 2026] ],
+  top-note: [ #emph[Last updated in Dec 2026] ],
   locale-catalog-language: "en",
   page-size: "us-letter",
   page-top-margin: 0.7in,
@@ -77,8 +77,8 @@
   entries-highlights-space-between-bullet-and-text: 0.5em,
   date: datetime(
     year: 2026,
-    month: 10,
-    day: 21,
+    month: 12,
+    day: 2,
   ),
 )
 
@@ -107,6 +107,36 @@ Hackathon champion and runner-up who works independently or in teams, documents 
 
 #regular-entry(
   [
+    #strong[HackForGov 2026 - Western Visayas Regionals]
+
+    - 1st runner-up in the team competition with Popcorn Prophets, representing UP Visayas.
+
+    - Recognized by CERT-PH as a top individual performer.
+
+  ],
+  [
+    October 2026
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Hack Iloilo 2026 - Sackto]
+
+    - Won 1st place with Popcorn Prophets for Sackto, a rice mill management prototype built in 48 hours.
+
+    - Co-developed a system for Hiligaynon SMS booking and price inquiries, harvest forecasting, and batch tracking.
+
+  ],
+  [
+    October 2026
+
+  ],
+)
+
+#regular-entry(
+  [
     #strong[AI SUMMIT Reed Elsevier PH Hackathon 2026]
 
     - 1st runner-up with team Popcorn Prophets in the Reed Elsevier Philippines AI Summit hackathon.
@@ -122,9 +152,9 @@ Hackathon champion and runner-up who works independently or in teams, documents 
 
 #regular-entry(
   [
-    #strong[Quantum and Cybersecurity CTF Hackathon 2026]
+    #strong[Quantum Computing and Cybersecurity Hackathon 2026]
 
-    - Champion of the quantum-themed cybersecurity CTF.
+    - Won the Visayas leg with Popcorn Prophets in a Jeopardy-style cybersecurity CTF at UP Visayas.
 
     - Solved quantum problems that involved investigating qubit behavior.
 
@@ -132,7 +162,7 @@ Hackathon champion and runner-up who works independently or in teams, documents 
 
   ],
   [
-    July 2026
+    June 2026
 
   ],
 )
@@ -356,7 +386,7 @@ Hackathon champion and runner-up who works independently or in teams, documents 
   [
     Jan 2018 – present
 
-    8 years 10 months
+    9 years
 
   ],
 )
@@ -386,7 +416,7 @@ Hackathon champion and runner-up who works independently or in teams, documents 
   [
     Jan 2024 – present
 
-    2 years 10 months
+    3 years
 
   ],
 )

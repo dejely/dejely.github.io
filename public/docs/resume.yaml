@@ -17,16 +17,28 @@ cv:
       - "Hackathon champion and runner-up who works independently or in teams, documents systems clearly, and designs for process consistency and scalability."
 
     achievements:
+      - name: "HackForGov 2026 - Western Visayas Regionals"
+        date: "October 2026"
+        highlights:
+          - "1st runner-up in the team competition with Popcorn Prophets, representing UP Visayas."
+          - "Recognized by CERT-PH as a top individual performer."
+
+      - name: "Hack Iloilo 2026 - Sackto"
+        date: "October 2026"
+        highlights:
+          - "Won 1st place with Popcorn Prophets for Sackto, a rice mill management prototype built in 48 hours."
+          - "Co-developed a system for Hiligaynon SMS booking and price inquiries, harvest forecasting, and batch tracking."
+
       - name: "AI SUMMIT Reed Elsevier PH Hackathon 2026"
         date: "October 2026"
         highlights:
           - "1st runner-up with team Popcorn Prophets in the Reed Elsevier Philippines AI Summit hackathon."
           - "Led DevOps and deployment, shipping an AI-powered product to production within a 4-hour development window."
 
-      - name: "Quantum and Cybersecurity CTF Hackathon 2026"
-        date: "July 2026"
+      - name: "Quantum Computing and Cybersecurity Hackathon 2026"
+        date: "June 2026"
         highlights:
-          - "Champion of the quantum-themed cybersecurity CTF."
+          - "Won the Visayas leg with Popcorn Prophets in a Jeopardy-style cybersecurity CTF at UP Visayas."
           - "Solved quantum problems that involved investigating qubit behavior."
           - "Solved cryptography questions that involved quantum mechanics."
       - name: "TrackTech CSS Hackathon"

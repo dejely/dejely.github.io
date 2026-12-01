@@ -16,6 +16,26 @@ Experienced with API integrations, LLM workflows on AWS, real-time data pipeline
 Hackathon champion and runner-up who works independently or in teams, documents systems clearly, and designs for process consistency and scalability.
 
 # Achievements
+## **HackForGov 2026 - Western Visayas Regionals**
+
+October 2026
+
+- 1st runner-up in the team competition with Popcorn Prophets, representing UP Visayas.
+
+- Recognized by CERT-PH as a top individual performer.
+
+
+
+## **Hack Iloilo 2026 - Sackto**
+
+October 2026
+
+- Won 1st place with Popcorn Prophets for Sackto, a rice mill management prototype built in 48 hours.
+
+- Co-developed a system for Hiligaynon SMS booking and price inquiries, harvest forecasting, and batch tracking.
+
+
+
 ## **AI SUMMIT Reed Elsevier PH Hackathon 2026**
 
 October 2026
@@ -26,11 +46,11 @@ October 2026
 
 
 
-## **Quantum and Cybersecurity CTF Hackathon 2026**
+## **Quantum Computing and Cybersecurity Hackathon 2026**
 
-July 2026
+June 2026
 
-- Champion of the quantum-themed cybersecurity CTF.
+- Won the Visayas leg with Popcorn Prophets in a Jeopardy-style cybersecurity CTF at UP Visayas.
 
 - Solved quantum problems that involved investigating qubit behavior.
 
@@ -177,7 +197,7 @@ Jan 2018 – present
 
 
 
-8 years 10 months
+9 years
 
 - Built internal-style web and mobile tools (dashboards, budgeting, reporting, monitoring) with React, TypeScript, Python, Expo, Supabase, PostgreSQL, and Firebase.
 
@@ -201,7 +221,7 @@ Jan 2024 – present
 
 
 
-2 years 10 months
+3 years
 
 - Competed in cybersecurity competitions covering network analysis, forensics, cryptography, and web exploitation.
 

@@ -11,15 +11,26 @@ export type Achievement = {
 
 export const ACHIEVEMENTS: readonly Achievement[] = [
   {
-    name: 'HackForGov 5',
+    name: 'HackForGov 2026 - Western Visayas Regionals',
     year: 2026,
-    result: '1st Runner-Up (Team) · 3rd Runner-Up (Individual)',
+    result: '1st Runner-Up (Team) · Top Individual Performer',
     category: 'CTF - Jeopardy',
     highlights: [
-      'Placed 1st runner-up in the team category at HackForGov 5.',
-      'Earned 3rd runner-up in the individual category.',
+      'Placed 1st runner-up with Popcorn Prophets, representing UP Visayas.',
+      'Recognized by CERT-PH as a top individual performer.',
     ],
     tone: 'warning',
+  },
+  {
+    name: 'Hack Iloilo 2026 - Sackto',
+    year: 2026,
+    result: '1st Place',
+    category: 'Hackathon',
+    highlights: [
+      'Won 1st place with Popcorn Prophets for Sackto, a rice mill management prototype built in 48 hours.',
+      'Co-developed a system for Hiligaynon SMS booking and price inquiries, harvest forecasting, and batch tracking.',
+    ],
+    tone: 'success',
   },
   {
     name: 'AI SUMMIT Reed Elsevier PH Hackathon',
@@ -38,7 +49,7 @@ export const ACHIEVEMENTS: readonly Achievement[] = [
     result: 'Champion',
     category: 'CTF - Jeopardy',
     highlights: [
-      "Won 1st place in the Philippines' first quantum-themed cybersecurity CTF competition.",
+      'Won the Visayas leg with Popcorn Prophets in a Jeopardy-style cybersecurity CTF at UP Visayas.',
       'Solved challenges involving quantum computing concepts, cryptography, cybersecurity, and circuit-based problem solving.',
     ],
     tone: 'accent',
