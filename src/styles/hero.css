@@ -103,16 +103,18 @@
   width: 80px;
   height: 80px;
   margin: 0 auto 1rem;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.pixel-hero__icon::before {
+  content: '';
+  position: absolute;
+  inset: 0;
   background: var(--pixel-surface);
   border: 4px solid #000;
   box-shadow: 0 6px 0 var(--pixel-border), 0 6px 0 3px #000;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.pixel-hero__glyph {
-  font-size: 1rem;
 }
 
 .pixel-eyebrow {

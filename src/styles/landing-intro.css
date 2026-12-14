@@ -1,0 +1,14 @@
+.intro-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  font-size: min(9.5vw, 42px, 12vh);
+}
+
+.intro-mark {
+  display: block;
+  width: 57px;
+  height: 33px;
+  overflow: visible;
+  filter: drop-shadow(0 2px 0 #0a0d12);
+}
