@@ -55,6 +55,7 @@ export default function LandingIntro({ full }: { full: boolean }) {
         <svg className="intro-mark" viewBox="-9.5 -5.5 19 11">
           {pixels.map(({ fill, style }, i) => (
             <g key={i} fill={fill} style={style}>
+              {full && <rect className="intro-trail" x="-0.5" y="1.6" width="1" height="1" />}
               <rect x="-1" y="-1" width="2" height="2" />
             </g>
           ))}

@@ -55,6 +55,47 @@
   to { transform: scale(.8, 1.12) rotate(200deg); opacity: 0; }
 }
 
+[data-intro='full'] .intro-mark {
+  --zoom: 2;
+  animation: intro-align 2.03s both;
+}
+
+@media (max-width: 390px), (max-height: 340px) {
+  [data-intro='full'] .intro-mark { --zoom: 1.55; }
+}
+
+[data-intro='full'] .intro-mark g {
+  animation: intro-orbit 590ms var(--delay) both;
+}
+
+.intro-trail {
+  animation: intro-trail 590ms var(--delay) both;
+}
+
+/* The final transform comes from each square's position in the static mark. */
+@keyframes intro-orbit {
+  from {
+    transform: rotate(var(--angle)) translateX(6px) scale(.45);
+    opacity: 0;
+    animation-timing-function: ease-out;
+  }
+  12% { opacity: 1; }
+  45% {
+    transform: rotate(calc(var(--angle) + 48deg)) translateX(var(--radius)) scale(.8);
+    animation-timing-function: ease-in;
+  }
+  72% {
+    transform: rotate(calc(var(--angle) + 86deg)) translateX(calc(var(--radius) * .7)) scale(.65);
+    animation-timing-function: cubic-bezier(.2,.7,.3,1.12);
+  }
+}
+
+@keyframes intro-trail {
+  from, to { opacity: 0; }
+  45% { opacity: .55; transform: translateY(1px); }
+  80% { opacity: 0; }
+}
+
 @keyframes intro-clear {
   to { opacity: 0; visibility: hidden; }
 }
