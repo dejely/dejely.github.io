@@ -12,3 +12,38 @@
   overflow: visible;
   filter: drop-shadow(0 2px 0 #0a0d12);
 }
+
+/* Keep the badge in layout throughout the flight. Only its contents move. */
+[data-intro='full'] .intro-stage {
+  animation: intro-land 530ms 1.5s cubic-bezier(.45,0,.2,1) both;
+}
+
+.intro-backdrop {
+  position: fixed;
+  inset: 0;
+  background:
+    repeating-linear-gradient(transparent 0 3px, #0002 3px 4px),
+    radial-gradient(ellipse at center, #1d314b, var(--pixel-bg) 68%);
+  animation: intro-clear 330ms 1.49s ease-out both;
+}
+
+@keyframes intro-clear {
+  to { opacity: 0; visibility: hidden; }
+}
+
+@keyframes intro-land {
+  from { transform: translateY(var(--from-y)); }
+  75% { transform: translateY(-6px); }
+  90% { transform: translateY(3px); }
+  to { transform: none; }
+}
+
+[data-intro='full'] .pixel-hero__icon::before {
+  animation: intro-badge 300ms 1.7s both;
+}
+
+@keyframes intro-badge {
+  from { opacity: 0; transform: scale(.6); }
+  65% { opacity: 1; transform: scale(1.08); }
+  to { transform: none; }
+}
