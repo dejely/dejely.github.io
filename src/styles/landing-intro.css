@@ -96,6 +96,61 @@
   80% { opacity: 0; }
 }
 
+@keyframes intro-align {
+  0%, 43% { transform: scale(var(--zoom)); }
+  47% { transform: scale(calc(var(--zoom) * 1.1)); }
+  49% { transform: scale(var(--zoom)); }
+  55%, 74% { transform: translateX(-3.05em) scale(var(--zoom)); }
+  93% { transform: scale(.92); }
+  97% { transform: scale(1.06); }
+  to { transform: none; }
+}
+
+.intro-name {
+  position: absolute;
+  left: calc(50% - 1.2em);
+  font-family: 'Press Start 2P', monospace;
+  line-height: 1.2;
+  text-shadow: 0 .1em #0a0d12, 0 0 .35em #5aa6f24d;
+  animation: intro-word 470ms 1.12s both;
+}
+
+.intro-name span {
+  display: block;
+  animation: intro-type 250ms 1.13s steps(5, start) both;
+}
+
+.intro-name::after {
+  content: '';
+  position: absolute;
+  bottom: .15em;
+  left: 100%;
+  width: .48em;
+  height: .13em;
+  background: var(--pixel-success);
+  animation: intro-caret 250ms 1.13s steps(5, start) both, intro-blink 200ms 1.13s steps(1) infinite;
+}
+
+@keyframes intro-type {
+  from { clip-path: inset(0 100% -30% 0); }
+  to { clip-path: inset(0 0 -30% 0); }
+}
+
+@keyframes intro-caret {
+  from { left: 0; }
+  to { left: 100%; }
+}
+
+@keyframes intro-blink {
+  from { opacity: 1; }
+  65%, to { opacity: 0; }
+}
+
+@keyframes intro-word {
+  from, to { opacity: 0; }
+  3%, 74% { opacity: 1; }
+}
+
 @keyframes intro-clear {
   to { opacity: 0; visibility: hidden; }
 }

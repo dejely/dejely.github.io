@@ -50,6 +50,9 @@ export default function LandingIntro({ full }: { full: boolean }) {
               <circle r="40" stroke="var(--pixel-accent)" strokeDasharray="75 177" />
               <circle r="40" stroke="var(--pixel-success)" strokeDasharray="44 208" strokeDashoffset="-75" />
             </svg>
+            <div className="intro-name">
+              <span>Dejel</span>
+            </div>
           </>
         )}
         <svg className="intro-mark" viewBox="-9.5 -5.5 19 11">
