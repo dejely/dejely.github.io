@@ -64,6 +64,7 @@ export default function LandingIntro({ full }: { full: boolean }) {
           ))}
         </svg>
       </div>
+      {full && <div className="intro-sparks" />}
     </div>
   )
 }

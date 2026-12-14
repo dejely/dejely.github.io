@@ -171,3 +171,20 @@
   65% { opacity: 1; transform: scale(1.08); }
   to { transform: none; }
 }
+
+.intro-sparks {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  box-shadow:
+    -55px -28px var(--pixel-primary), 60px 21px var(--pixel-accent),
+    48px -45px var(--pixel-success), -51px 46px var(--pixel-warning),
+    26px 57px var(--pixel-primary), -16px -58px var(--pixel-accent);
+  animation: intro-impact 320ms 1.86s both;
+}
+
+@keyframes intro-impact {
+  from { transform: scale(.6); opacity: 0; }
+  24% { opacity: 1; }
+  to { transform: scale(1.4); opacity: 0; }
+}
