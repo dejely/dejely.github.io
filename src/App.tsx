@@ -1,5 +1,7 @@
 import { Suspense, lazy } from 'react'
 import './styles'
+import LandingIntro from './components/LandingIntro'
+import { useLandingIntro } from './lib/useLandingIntro'
 import {
   CustomCursor,
   HeroBackgroundScene,
@@ -43,8 +45,10 @@ type AppProps = {
 }
 
 function App({ animateIntro = true }: AppProps) {
+  const intro = useLandingIntro(animateIntro)
+
   return (
-    <div className="pixel-root pixel-texture">
+    <div className="pixel-root pixel-texture" data-intro={intro}>
       <CustomCursor />
       <PixelNav items={NAV_ITEMS} />
 
@@ -52,12 +56,8 @@ function App({ animateIntro = true }: AppProps) {
         <section id="hero" className="pixel-hero">
           <HeroBackgroundScene />
 
-          <div
-            className={`pixel-hero__inner${animateIntro ? ' pixel-fade-in' : ''}`}
-          >
-            <div className="pixel-hero__icon" aria-hidden="true">
-              <span className="pixel-text-heading pixel-hero__glyph">{'</>'}</span>
-            </div>
+          <div className="pixel-hero__inner">
+            <LandingIntro full={intro === 'full'} />
 
             <p className="pixel-text-label pixel-eyebrow">{HERO_CONTENT.eyebrow}</p>
             <h1 className="pixel-text-heading pixel-hero__title">{HERO_CONTENT.title}</h1>
