@@ -27,6 +27,34 @@
   animation: intro-clear 330ms 1.49s ease-out both;
 }
 
+.intro-seed {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: var(--pixel-primary);
+  animation: intro-seed 130ms ease-in both;
+}
+
+@keyframes intro-seed {
+  60% { transform: scale(1.35, .8); opacity: 1; }
+  to { transform: scale(0); opacity: 0; }
+}
+
+.intro-ring {
+  position: absolute;
+  width: 2.4em;
+  filter: drop-shadow(0 0 8px #5aa6f254);
+  animation: intro-spin 350ms 70ms ease-in-out both;
+}
+
+@keyframes intro-spin {
+  from { transform: scale(.1) rotate(-130deg); opacity: 0; }
+  14% { opacity: 1; }
+  55% { transform: scale(1.08) rotate(60deg); }
+  78% { transform: scale(1.18, .75) rotate(140deg); opacity: 1; }
+  to { transform: scale(.8, 1.12) rotate(200deg); opacity: 0; }
+}
+
 @keyframes intro-clear {
   to { opacity: 0; visibility: hidden; }
 }

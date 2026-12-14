@@ -42,6 +42,16 @@ export default function LandingIntro({ full }: { full: boolean }) {
     <div ref={icon} className="pixel-hero__icon" aria-hidden="true">
       {full && <div className="intro-backdrop" />}
       <div className="intro-stage">
+        {full && (
+          <>
+            <div className="intro-seed" />
+            <svg className="intro-ring" viewBox="-50 -50 100 100" fill="none" strokeWidth="10">
+              <circle r="40" stroke="var(--pixel-primary)" />
+              <circle r="40" stroke="var(--pixel-accent)" strokeDasharray="75 177" />
+              <circle r="40" stroke="var(--pixel-success)" strokeDasharray="44 208" strokeDashoffset="-75" />
+            </svg>
+          </>
+        )}
         <svg className="intro-mark" viewBox="-9.5 -5.5 19 11">
           {pixels.map(({ fill, style }, i) => (
             <g key={i} fill={fill} style={style}>
