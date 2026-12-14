@@ -188,3 +188,21 @@
   24% { opacity: 1; }
   to { transform: scale(1.4); opacity: 0; }
 }
+
+/* Use the same stagger on repeat visits without the full-screen sequence. */
+[data-intro='full'] { --reveal: 1.7s; }
+[data-intro='short'] { --reveal: 0s; }
+[data-intro='short'] .pixel-hero__icon { animation: intro-badge 250ms both; }
+
+[data-intro] .pixel-nav,
+[data-intro] .pixel-hero__inner > :not(.pixel-hero__icon),
+[data-intro] .workshop {
+  animation: pixelFadeIn 260ms calc(var(--reveal) + var(--stagger, 0ms)) ease-out backwards;
+}
+
+[data-intro] .pixel-eyebrow { --stagger: 40ms; }
+[data-intro] .pixel-hero__title { --stagger: 80ms; }
+[data-intro] .pixel-hero__copy { --stagger: 120ms; }
+[data-intro] .pixel-hero__actions { --stagger: 160ms; }
+[data-intro] .pixel-hero__pixels { --stagger: 190ms; }
+[data-intro] .workshop { --stagger: 220ms; }
